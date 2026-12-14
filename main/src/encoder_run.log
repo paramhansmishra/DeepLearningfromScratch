@@ -1,0 +1,309 @@
+2026-12-14 11:12:38,520 | encoder | INFO | Loaded CSV. rows after dropna = 130162
+2026-12-14 11:12:38,520 | ohe | INFO | build start. total sentences = 130162
+2026-12-14 11:12:38,715 | ohe | INFO | build done. unique words (vocab) = 116147
+2026-12-14 11:12:38,716 | encoder | INFO | OHE built. vocab (wordlist length) = 116147
+2026-12-14 11:12:38,716 | lstm | INFO | LSTM init. iSize=116147 hSize=64
+2026-12-14 11:12:38,827 | encoder | INFO | LSTM created. iSize=116147 hSize=64
+2026-12-14 11:12:38,840 | encoder | INFO | Starting encoder loop over 130162 sentences.
+2026-12-14 11:12:39,400 | encoder | INFO | Progress 500/130162 (0.4%) | 0.6 s elapsed | 892.5 sent/s | ETA 145.3 s
+2026-12-14 11:12:40,184 | encoder | INFO | Progress 1000/130162 (0.8%) | 1.3 s elapsed | 743.6 sent/s | ETA 173.7 s
+2026-12-14 11:12:41,093 | encoder | INFO | Progress 1500/130162 (1.2%) | 2.3 s elapsed | 665.7 sent/s | ETA 193.3 s
+2026-12-14 11:12:42,170 | encoder | INFO | Progress 2000/130162 (1.5%) | 3.3 s elapsed | 600.5 sent/s | ETA 213.4 s
+2026-12-14 11:12:43,435 | encoder | INFO | Progress 2500/130162 (1.9%) | 4.6 s elapsed | 544.1 sent/s | ETA 234.6 s
+2026-12-14 11:12:45,432 | encoder | INFO | Progress 3000/130162 (2.3%) | 6.6 s elapsed | 455.1 sent/s | ETA 279.4 s
+2026-12-14 11:12:48,284 | encoder | INFO | Progress 3500/130162 (2.7%) | 9.4 s elapsed | 370.6 sent/s | ETA 341.8 s
+2026-12-14 11:12:50,917 | encoder | INFO | Progress 4000/130162 (3.1%) | 12.1 s elapsed | 331.2 sent/s | ETA 380.9 s
+2026-12-14 11:12:53,773 | encoder | INFO | Progress 4500/130162 (3.5%) | 14.9 s elapsed | 301.3 sent/s | ETA 417.0 s
+2026-12-14 11:12:55,347 | lstm | INFO | LSTM processed 50000 words so far
+2026-12-14 11:12:56,276 | encoder | INFO | Progress 5000/130162 (3.8%) | 17.4 s elapsed | 286.8 sent/s | ETA 436.5 s
+2026-12-14 11:12:58,718 | encoder | INFO | Progress 5500/130162 (4.2%) | 19.9 s elapsed | 276.7 sent/s | ETA 450.6 s
+2026-12-14 11:13:01,330 | encoder | INFO | Progress 6000/130162 (4.6%) | 22.5 s elapsed | 266.8 sent/s | ETA 465.4 s
+2026-12-14 11:13:03,934 | encoder | INFO | Progress 6500/130162 (5.0%) | 25.1 s elapsed | 259.0 sent/s | ETA 477.4 s
+2026-12-14 11:13:06,553 | encoder | INFO | Progress 7000/130162 (5.4%) | 27.7 s elapsed | 252.6 sent/s | ETA 487.6 s
+2026-12-14 11:13:09,069 | encoder | INFO | Progress 7500/130162 (5.8%) | 30.2 s elapsed | 248.1 sent/s | ETA 494.4 s
+2026-12-14 11:13:11,676 | lstm | INFO | LSTM processed 100000 words so far
+2026-12-14 11:13:11,764 | encoder | INFO | Progress 8000/130162 (6.1%) | 32.9 s elapsed | 243.0 sent/s | ETA 502.8 s
+2026-12-14 11:13:14,447 | encoder | INFO | Progress 8500/130162 (6.5%) | 35.6 s elapsed | 238.7 sent/s | ETA 509.7 s
+2026-12-14 11:13:16,946 | encoder | INFO | Progress 9000/130162 (6.9%) | 38.1 s elapsed | 236.2 sent/s | ETA 513.0 s
+2026-12-14 11:13:19,524 | encoder | INFO | Progress 9500/130162 (7.3%) | 40.7 s elapsed | 233.5 sent/s | ETA 516.7 s
+2026-12-14 11:13:22,160 | encoder | INFO | Progress 10000/130162 (7.7%) | 43.3 s elapsed | 230.8 sent/s | ETA 520.5 s
+2026-12-14 11:13:24,903 | encoder | INFO | Progress 10500/130162 (8.1%) | 46.1 s elapsed | 227.9 sent/s | ETA 525.0 s
+2026-12-14 11:13:27,509 | encoder | INFO | Progress 11000/130162 (8.5%) | 48.7 s elapsed | 226.0 sent/s | ETA 527.2 s
+2026-12-14 11:13:27,976 | lstm | INFO | LSTM processed 150000 words so far
+2026-12-14 11:13:30,258 | encoder | INFO | Progress 11500/130162 (8.8%) | 51.4 s elapsed | 223.7 sent/s | ETA 530.6 s
+2026-12-14 11:13:32,821 | encoder | INFO | Progress 12000/130162 (9.2%) | 54.0 s elapsed | 222.3 sent/s | ETA 531.5 s
+2026-12-14 11:13:35,557 | encoder | INFO | Progress 12500/130162 (9.6%) | 56.7 s elapsed | 220.4 sent/s | ETA 533.9 s
+2026-12-14 11:13:38,229 | encoder | INFO | Progress 13000/130162 (10.0%) | 59.4 s elapsed | 218.9 sent/s | ETA 535.2 s
+2026-12-14 11:13:40,761 | encoder | INFO | Progress 13500/130162 (10.4%) | 61.9 s elapsed | 218.0 sent/s | ETA 535.1 s
+2026-12-14 11:13:43,401 | encoder | INFO | Progress 14000/130162 (10.8%) | 64.6 s elapsed | 216.8 sent/s | ETA 535.7 s
+2026-12-14 11:13:44,268 | lstm | INFO | LSTM processed 200000 words so far
+2026-12-14 11:13:46,102 | encoder | INFO | Progress 14500/130162 (11.1%) | 67.3 s elapsed | 215.6 sent/s | ETA 536.5 s
+2026-12-14 11:13:48,876 | encoder | INFO | Progress 15000/130162 (11.5%) | 70.0 s elapsed | 214.2 sent/s | ETA 537.7 s
+2026-12-14 11:13:51,694 | encoder | INFO | Progress 15500/130162 (11.9%) | 72.9 s elapsed | 212.8 sent/s | ETA 538.9 s
+2026-12-14 11:13:54,430 | encoder | INFO | Progress 16000/130162 (12.3%) | 75.6 s elapsed | 211.7 sent/s | ETA 539.3 s
+2026-12-14 11:13:57,356 | encoder | INFO | Progress 16500/130162 (12.7%) | 78.5 s elapsed | 210.1 sent/s | ETA 540.9 s
+2026-12-14 11:13:59,971 | encoder | INFO | Progress 17000/130162 (13.1%) | 81.1 s elapsed | 209.5 sent/s | ETA 540.1 s
+2026-12-14 11:14:00,634 | lstm | INFO | LSTM processed 250000 words so far
+2026-12-14 11:14:02,751 | encoder | INFO | Progress 17500/130162 (13.4%) | 83.9 s elapsed | 208.6 sent/s | ETA 540.2 s
+2026-12-14 11:14:05,449 | encoder | INFO | Progress 18000/130162 (13.8%) | 86.6 s elapsed | 207.8 sent/s | ETA 539.7 s
+2026-12-14 11:14:08,006 | encoder | INFO | Progress 18500/130162 (14.2%) | 89.2 s elapsed | 207.5 sent/s | ETA 538.2 s
+2026-12-14 11:14:10,691 | encoder | INFO | Progress 19000/130162 (14.6%) | 91.9 s elapsed | 206.9 sent/s | ETA 537.4 s
+2026-12-14 11:14:13,292 | encoder | INFO | Progress 19500/130162 (15.0%) | 94.5 s elapsed | 206.5 sent/s | ETA 536.0 s
+2026-12-14 11:14:15,859 | encoder | INFO | Progress 20000/130162 (15.4%) | 97.0 s elapsed | 206.1 sent/s | ETA 534.4 s
+2026-12-14 11:14:16,892 | lstm | INFO | LSTM processed 300000 words so far
+2026-12-14 11:14:18,310 | encoder | INFO | Progress 20500/130162 (15.7%) | 99.5 s elapsed | 206.1 sent/s | ETA 532.1 s
+2026-12-14 11:14:20,916 | encoder | INFO | Progress 21000/130162 (16.1%) | 102.1 s elapsed | 205.7 sent/s | ETA 530.6 s
+2026-12-14 11:14:23,705 | encoder | INFO | Progress 21500/130162 (16.5%) | 104.9 s elapsed | 205.0 sent/s | ETA 530.0 s
+2026-12-14 11:14:26,377 | encoder | INFO | Progress 22000/130162 (16.9%) | 107.5 s elapsed | 204.6 sent/s | ETA 528.7 s
+2026-12-14 11:14:29,003 | encoder | INFO | Progress 22500/130162 (17.3%) | 110.2 s elapsed | 204.2 sent/s | ETA 527.1 s
+2026-12-14 11:14:31,749 | encoder | INFO | Progress 23000/130162 (17.7%) | 112.9 s elapsed | 203.7 sent/s | ETA 526.1 s
+2026-12-14 11:14:33,155 | lstm | INFO | LSTM processed 350000 words so far
+2026-12-14 11:14:34,132 | encoder | INFO | Progress 23500/130162 (18.1%) | 115.3 s elapsed | 203.8 sent/s | ETA 523.3 s
+2026-12-14 11:14:36,879 | encoder | INFO | Progress 24000/130162 (18.4%) | 118.0 s elapsed | 203.3 sent/s | ETA 522.1 s
+2026-12-14 11:14:39,403 | encoder | INFO | Progress 24500/130162 (18.8%) | 120.6 s elapsed | 203.2 sent/s | ETA 520.0 s
+2026-12-14 11:14:42,077 | encoder | INFO | Progress 25000/130162 (19.2%) | 123.2 s elapsed | 202.9 sent/s | ETA 518.4 s
+2026-12-14 11:14:44,837 | encoder | INFO | Progress 25500/130162 (19.6%) | 126.0 s elapsed | 202.4 sent/s | ETA 517.1 s
+2026-12-14 11:14:47,356 | encoder | INFO | Progress 26000/130162 (20.0%) | 128.5 s elapsed | 202.3 sent/s | ETA 514.9 s
+2026-12-14 11:14:49,435 | lstm | INFO | LSTM processed 400000 words so far
+2026-12-14 11:14:49,995 | encoder | INFO | Progress 26500/130162 (20.4%) | 131.2 s elapsed | 202.1 sent/s | ETA 513.1 s
+2026-12-14 11:14:52,715 | encoder | INFO | Progress 27000/130162 (20.7%) | 133.9 s elapsed | 201.7 sent/s | ETA 511.5 s
+2026-12-14 11:14:55,286 | encoder | INFO | Progress 27500/130162 (21.1%) | 136.4 s elapsed | 201.5 sent/s | ETA 509.4 s
+2026-12-14 11:14:57,787 | encoder | INFO | Progress 28000/130162 (21.5%) | 138.9 s elapsed | 201.5 sent/s | ETA 507.0 s
+2026-12-14 11:15:00,300 | encoder | INFO | Progress 28500/130162 (21.9%) | 141.5 s elapsed | 201.5 sent/s | ETA 504.6 s
+2026-12-14 11:15:02,976 | encoder | INFO | Progress 29000/130162 (22.3%) | 144.1 s elapsed | 201.2 sent/s | ETA 502.8 s
+2026-12-14 11:15:05,713 | lstm | INFO | LSTM processed 450000 words so far
+2026-12-14 11:15:05,765 | encoder | INFO | Progress 29500/130162 (22.7%) | 146.9 s elapsed | 200.8 sent/s | ETA 501.3 s
+2026-12-14 11:15:08,365 | encoder | INFO | Progress 30000/130162 (23.0%) | 149.5 s elapsed | 200.6 sent/s | ETA 499.2 s
+2026-12-14 11:15:11,093 | encoder | INFO | Progress 30500/130162 (23.4%) | 152.3 s elapsed | 200.3 sent/s | ETA 497.5 s
+2026-12-14 11:15:13,569 | encoder | INFO | Progress 31000/130162 (23.8%) | 154.7 s elapsed | 200.3 sent/s | ETA 494.9 s
+2026-12-14 11:15:15,994 | encoder | INFO | Progress 31500/130162 (24.2%) | 157.2 s elapsed | 200.4 sent/s | ETA 492.2 s
+2026-12-14 11:15:18,477 | encoder | INFO | Progress 32000/130162 (24.6%) | 159.6 s elapsed | 200.5 sent/s | ETA 489.7 s
+2026-12-14 11:15:21,039 | encoder | INFO | Progress 32500/130162 (25.0%) | 162.2 s elapsed | 200.4 sent/s | ETA 487.4 s
+2026-12-14 11:15:22,024 | lstm | INFO | LSTM processed 500000 words so far
+2026-12-14 11:15:23,707 | encoder | INFO | Progress 33000/130162 (25.4%) | 164.9 s elapsed | 200.2 sent/s | ETA 485.4 s
+2026-12-14 11:15:26,049 | encoder | INFO | Progress 33500/130162 (25.7%) | 167.2 s elapsed | 200.3 sent/s | ETA 482.5 s
+2026-12-14 11:15:28,691 | encoder | INFO | Progress 34000/130162 (26.1%) | 169.9 s elapsed | 200.2 sent/s | ETA 480.4 s
+2026-12-14 11:15:31,270 | encoder | INFO | Progress 34500/130162 (26.5%) | 172.4 s elapsed | 200.1 sent/s | ETA 478.1 s
+2026-12-14 11:15:33,812 | encoder | INFO | Progress 35000/130162 (26.9%) | 175.0 s elapsed | 200.0 sent/s | ETA 475.7 s
+2026-12-14 11:15:36,324 | encoder | INFO | Progress 35500/130162 (27.3%) | 177.5 s elapsed | 200.0 sent/s | ETA 473.3 s
+2026-12-14 11:15:38,261 | lstm | INFO | LSTM processed 550000 words so far
+2026-12-14 11:15:38,937 | encoder | INFO | Progress 36000/130162 (27.7%) | 180.1 s elapsed | 199.9 sent/s | ETA 471.1 s
+2026-12-14 11:15:41,442 | encoder | INFO | Progress 36500/130162 (28.0%) | 182.6 s elapsed | 199.9 sent/s | ETA 468.6 s
+2026-12-14 11:15:44,088 | encoder | INFO | Progress 37000/130162 (28.4%) | 185.2 s elapsed | 199.7 sent/s | ETA 466.4 s
+2026-12-14 11:15:46,725 | encoder | INFO | Progress 37500/130162 (28.8%) | 187.9 s elapsed | 199.6 sent/s | ETA 464.3 s
+2026-12-14 11:15:49,416 | encoder | INFO | Progress 38000/130162 (29.2%) | 190.6 s elapsed | 199.4 sent/s | ETA 462.2 s
+2026-12-14 11:15:52,040 | encoder | INFO | Progress 38500/130162 (29.6%) | 193.2 s elapsed | 199.3 sent/s | ETA 460.0 s
+2026-12-14 11:15:54,635 | lstm | INFO | LSTM processed 600000 words so far
+2026-12-14 11:15:54,715 | encoder | INFO | Progress 39000/130162 (30.0%) | 195.9 s elapsed | 199.1 sent/s | ETA 457.9 s
+2026-12-14 11:15:57,302 | encoder | INFO | Progress 39500/130162 (30.3%) | 198.5 s elapsed | 199.0 sent/s | ETA 455.5 s
+2026-12-14 11:15:59,872 | encoder | INFO | Progress 40000/130162 (30.7%) | 201.0 s elapsed | 199.0 sent/s | ETA 453.1 s
+2026-12-14 11:16:02,422 | encoder | INFO | Progress 40500/130162 (31.1%) | 203.6 s elapsed | 198.9 sent/s | ETA 450.7 s
+2026-12-14 11:16:05,172 | encoder | INFO | Progress 41000/130162 (31.5%) | 206.3 s elapsed | 198.7 sent/s | ETA 448.7 s
+2026-12-14 11:16:07,876 | encoder | INFO | Progress 41500/130162 (31.9%) | 209.0 s elapsed | 198.5 sent/s | ETA 446.6 s
+2026-12-14 11:16:10,438 | encoder | INFO | Progress 42000/130162 (32.3%) | 211.6 s elapsed | 198.5 sent/s | ETA 444.2 s
+2026-12-14 11:16:11,072 | lstm | INFO | LSTM processed 650000 words so far
+2026-12-14 11:16:13,028 | encoder | INFO | Progress 42500/130162 (32.7%) | 214.2 s elapsed | 198.4 sent/s | ETA 441.8 s
+2026-12-14 11:16:15,658 | encoder | INFO | Progress 43000/130162 (33.0%) | 216.8 s elapsed | 198.3 sent/s | ETA 439.5 s
+2026-12-14 11:16:18,162 | encoder | INFO | Progress 43500/130162 (33.4%) | 219.3 s elapsed | 198.3 sent/s | ETA 436.9 s
+2026-12-14 11:16:20,682 | encoder | INFO | Progress 44000/130162 (33.8%) | 221.8 s elapsed | 198.3 sent/s | ETA 434.4 s
+2026-12-14 11:16:23,388 | encoder | INFO | Progress 44500/130162 (34.2%) | 224.5 s elapsed | 198.2 sent/s | ETA 432.3 s
+2026-12-14 11:16:25,998 | encoder | INFO | Progress 45000/130162 (34.6%) | 227.2 s elapsed | 198.1 sent/s | ETA 429.9 s
+2026-12-14 11:16:27,428 | lstm | INFO | LSTM processed 700000 words so far
+2026-12-14 11:16:28,598 | encoder | INFO | Progress 45500/130162 (35.0%) | 229.8 s elapsed | 198.0 sent/s | ETA 427.5 s
+2026-12-14 11:16:31,406 | encoder | INFO | Progress 46000/130162 (35.3%) | 232.6 s elapsed | 197.8 sent/s | ETA 425.5 s
+2026-12-14 11:16:34,079 | encoder | INFO | Progress 46500/130162 (35.7%) | 235.2 s elapsed | 197.7 sent/s | ETA 423.2 s
+2026-12-14 11:16:36,619 | encoder | INFO | Progress 47000/130162 (36.1%) | 237.8 s elapsed | 197.7 sent/s | ETA 420.7 s
+2026-12-14 11:16:39,072 | encoder | INFO | Progress 47500/130162 (36.5%) | 240.2 s elapsed | 197.7 sent/s | ETA 418.1 s
+2026-12-14 11:16:41,734 | encoder | INFO | Progress 48000/130162 (36.9%) | 242.9 s elapsed | 197.6 sent/s | ETA 415.8 s
+2026-12-14 11:16:43,767 | lstm | INFO | LSTM processed 750000 words so far
+2026-12-14 11:16:44,372 | encoder | INFO | Progress 48500/130162 (37.3%) | 245.5 s elapsed | 197.5 sent/s | ETA 413.4 s
+2026-12-14 11:16:47,212 | encoder | INFO | Progress 49000/130162 (37.6%) | 248.4 s elapsed | 197.3 sent/s | ETA 411.4 s
+2026-12-14 11:16:49,823 | encoder | INFO | Progress 49500/130162 (38.0%) | 251.0 s elapsed | 197.2 sent/s | ETA 409.0 s
+2026-12-14 11:16:52,362 | encoder | INFO | Progress 50000/130162 (38.4%) | 253.5 s elapsed | 197.2 sent/s | ETA 406.5 s
+2026-12-14 11:16:54,726 | encoder | INFO | Progress 50500/130162 (38.8%) | 255.9 s elapsed | 197.4 sent/s | ETA 403.7 s
+2026-12-14 11:16:57,427 | encoder | INFO | Progress 51000/130162 (39.2%) | 258.6 s elapsed | 197.2 sent/s | ETA 401.4 s
+2026-12-14 11:16:59,999 | encoder | INFO | Progress 51500/130162 (39.6%) | 261.2 s elapsed | 197.2 sent/s | ETA 398.9 s
+2026-12-14 11:17:00,062 | lstm | INFO | LSTM processed 800000 words so far
+2026-12-14 11:17:02,528 | encoder | INFO | Progress 52000/130162 (40.0%) | 263.7 s elapsed | 197.2 sent/s | ETA 396.4 s
+2026-12-14 11:17:05,202 | encoder | INFO | Progress 52500/130162 (40.3%) | 266.4 s elapsed | 197.1 sent/s | ETA 394.0 s
+2026-12-14 11:17:07,811 | encoder | INFO | Progress 53000/130162 (40.7%) | 269.0 s elapsed | 197.0 sent/s | ETA 391.6 s
+2026-12-14 11:17:10,558 | encoder | INFO | Progress 53500/130162 (41.1%) | 271.7 s elapsed | 196.9 sent/s | ETA 389.4 s
+2026-12-14 11:17:13,139 | encoder | INFO | Progress 54000/130162 (41.5%) | 274.3 s elapsed | 196.9 sent/s | ETA 386.9 s
+2026-12-14 11:17:15,742 | encoder | INFO | Progress 54500/130162 (41.9%) | 276.9 s elapsed | 196.8 sent/s | ETA 384.4 s
+2026-12-14 11:17:16,427 | lstm | INFO | LSTM processed 850000 words so far
+2026-12-14 11:17:18,313 | encoder | INFO | Progress 55000/130162 (42.3%) | 279.5 s elapsed | 196.8 sent/s | ETA 381.9 s
+2026-12-14 11:17:20,791 | encoder | INFO | Progress 55500/130162 (42.6%) | 282.0 s elapsed | 196.8 sent/s | ETA 379.3 s
+2026-12-14 11:17:23,574 | encoder | INFO | Progress 56000/130162 (43.0%) | 284.7 s elapsed | 196.7 sent/s | ETA 377.1 s
+2026-12-14 11:17:26,308 | encoder | INFO | Progress 56500/130162 (43.4%) | 287.5 s elapsed | 196.5 sent/s | ETA 374.8 s
+2026-12-14 11:17:29,023 | encoder | INFO | Progress 57000/130162 (43.8%) | 290.2 s elapsed | 196.4 sent/s | ETA 372.5 s
+2026-12-14 11:17:31,886 | encoder | INFO | Progress 57500/130162 (44.2%) | 293.0 s elapsed | 196.2 sent/s | ETA 370.3 s
+2026-12-14 11:17:32,977 | lstm | INFO | LSTM processed 900000 words so far
+2026-12-14 11:17:34,470 | encoder | INFO | Progress 58000/130162 (44.6%) | 295.6 s elapsed | 196.2 sent/s | ETA 367.8 s
+2026-12-14 11:17:37,275 | encoder | INFO | Progress 58500/130162 (44.9%) | 298.4 s elapsed | 196.0 sent/s | ETA 365.6 s
+2026-12-14 11:17:39,893 | encoder | INFO | Progress 59000/130162 (45.3%) | 301.1 s elapsed | 196.0 sent/s | ETA 363.1 s
+2026-12-14 11:17:42,562 | encoder | INFO | Progress 59500/130162 (45.7%) | 303.7 s elapsed | 195.9 sent/s | ETA 360.7 s
+2026-12-14 11:17:45,153 | encoder | INFO | Progress 60000/130162 (46.1%) | 306.3 s elapsed | 195.9 sent/s | ETA 358.2 s
+2026-12-14 11:17:47,664 | encoder | INFO | Progress 60500/130162 (46.5%) | 308.8 s elapsed | 195.9 sent/s | ETA 355.6 s
+2026-12-14 11:17:49,398 | lstm | INFO | LSTM processed 950000 words so far
+2026-12-14 11:17:50,285 | encoder | INFO | Progress 61000/130162 (46.9%) | 311.4 s elapsed | 195.9 sent/s | ETA 353.1 s
+2026-12-14 11:17:52,800 | encoder | INFO | Progress 61500/130162 (47.2%) | 314.0 s elapsed | 195.9 sent/s | ETA 350.5 s
+2026-12-14 11:17:55,263 | encoder | INFO | Progress 62000/130162 (47.6%) | 316.4 s elapsed | 195.9 sent/s | ETA 347.9 s
+2026-12-14 11:17:57,715 | encoder | INFO | Progress 62500/130162 (48.0%) | 318.9 s elapsed | 196.0 sent/s | ETA 345.2 s
+2026-12-14 11:18:00,245 | encoder | INFO | Progress 63000/130162 (48.4%) | 321.4 s elapsed | 196.0 sent/s | ETA 342.6 s
+2026-12-14 11:18:02,883 | encoder | INFO | Progress 63500/130162 (48.8%) | 324.0 s elapsed | 196.0 sent/s | ETA 340.2 s
+2026-12-14 11:18:05,558 | encoder | INFO | Progress 64000/130162 (49.2%) | 326.7 s elapsed | 195.9 sent/s | ETA 337.8 s
+2026-12-14 11:18:05,750 | lstm | INFO | LSTM processed 1000000 words so far
+2026-12-14 11:18:08,156 | encoder | INFO | Progress 64500/130162 (49.6%) | 329.3 s elapsed | 195.9 sent/s | ETA 335.2 s
+2026-12-14 11:18:10,935 | encoder | INFO | Progress 65000/130162 (49.9%) | 332.1 s elapsed | 195.7 sent/s | ETA 332.9 s
+2026-12-14 11:18:13,552 | encoder | INFO | Progress 65500/130162 (50.3%) | 334.7 s elapsed | 195.7 sent/s | ETA 330.4 s
+2026-12-14 11:18:16,139 | encoder | INFO | Progress 66000/130162 (50.7%) | 337.3 s elapsed | 195.7 sent/s | ETA 327.9 s
+2026-12-14 11:18:18,820 | encoder | INFO | Progress 66500/130162 (51.1%) | 340.0 s elapsed | 195.6 sent/s | ETA 325.5 s
+2026-12-14 11:18:21,357 | encoder | INFO | Progress 67000/130162 (51.5%) | 342.5 s elapsed | 195.6 sent/s | ETA 322.9 s
+2026-12-14 11:18:22,013 | lstm | INFO | LSTM processed 1050000 words so far
+2026-12-14 11:18:23,989 | encoder | INFO | Progress 67500/130162 (51.9%) | 345.1 s elapsed | 195.6 sent/s | ETA 320.4 s
+2026-12-14 11:18:26,494 | encoder | INFO | Progress 68000/130162 (52.2%) | 347.7 s elapsed | 195.6 sent/s | ETA 317.8 s
+2026-12-14 11:18:29,141 | encoder | INFO | Progress 68500/130162 (52.6%) | 350.3 s elapsed | 195.5 sent/s | ETA 315.3 s
+2026-12-14 11:18:31,755 | encoder | INFO | Progress 69000/130162 (53.0%) | 352.9 s elapsed | 195.5 sent/s | ETA 312.8 s
+2026-12-14 11:18:34,360 | encoder | INFO | Progress 69500/130162 (53.4%) | 355.5 s elapsed | 195.5 sent/s | ETA 310.3 s
+2026-12-14 11:18:36,945 | encoder | INFO | Progress 70000/130162 (53.8%) | 358.1 s elapsed | 195.5 sent/s | ETA 307.8 s
+2026-12-14 11:18:38,305 | lstm | INFO | LSTM processed 1100000 words so far
+2026-12-14 11:18:39,480 | encoder | INFO | Progress 70500/130162 (54.2%) | 360.6 s elapsed | 195.5 sent/s | ETA 305.2 s
+2026-12-14 11:18:42,100 | encoder | INFO | Progress 71000/130162 (54.5%) | 363.3 s elapsed | 195.5 sent/s | ETA 302.7 s
+2026-12-14 11:18:44,815 | encoder | INFO | Progress 71500/130162 (54.9%) | 366.0 s elapsed | 195.4 sent/s | ETA 300.3 s
+2026-12-14 11:18:47,392 | encoder | INFO | Progress 72000/130162 (55.3%) | 368.6 s elapsed | 195.4 sent/s | ETA 297.7 s
+2026-12-14 11:18:50,061 | encoder | INFO | Progress 72500/130162 (55.7%) | 371.2 s elapsed | 195.3 sent/s | ETA 295.2 s
+2026-12-14 11:18:52,634 | encoder | INFO | Progress 73000/130162 (56.1%) | 373.8 s elapsed | 195.3 sent/s | ETA 292.7 s
+2026-12-14 11:18:54,611 | lstm | INFO | LSTM processed 1150000 words so far
+2026-12-14 11:18:55,245 | encoder | INFO | Progress 73500/130162 (56.5%) | 376.4 s elapsed | 195.3 sent/s | ETA 290.2 s
+2026-12-14 11:18:57,881 | encoder | INFO | Progress 74000/130162 (56.9%) | 379.0 s elapsed | 195.2 sent/s | ETA 287.7 s
+2026-12-14 11:19:00,434 | encoder | INFO | Progress 74500/130162 (57.2%) | 381.6 s elapsed | 195.2 sent/s | ETA 285.1 s
+2026-12-14 11:19:03,095 | encoder | INFO | Progress 75000/130162 (57.6%) | 384.3 s elapsed | 195.2 sent/s | ETA 282.6 s
+2026-12-14 11:19:05,618 | encoder | INFO | Progress 75500/130162 (58.0%) | 386.8 s elapsed | 195.2 sent/s | ETA 280.0 s
+2026-12-14 11:19:08,122 | encoder | INFO | Progress 76000/130162 (58.4%) | 389.3 s elapsed | 195.2 sent/s | ETA 277.4 s
+2026-12-14 11:19:10,572 | encoder | INFO | Progress 76500/130162 (58.8%) | 391.7 s elapsed | 195.3 sent/s | ETA 274.8 s
+2026-12-14 11:19:10,865 | lstm | INFO | LSTM processed 1200000 words so far
+2026-12-14 11:19:13,112 | encoder | INFO | Progress 77000/130162 (59.2%) | 394.3 s elapsed | 195.3 sent/s | ETA 272.2 s
+2026-12-14 11:19:15,849 | encoder | INFO | Progress 77500/130162 (59.5%) | 397.0 s elapsed | 195.2 sent/s | ETA 269.8 s
+2026-12-14 11:19:18,434 | encoder | INFO | Progress 78000/130162 (59.9%) | 399.6 s elapsed | 195.2 sent/s | ETA 267.2 s
+2026-12-14 11:19:21,082 | encoder | INFO | Progress 78500/130162 (60.3%) | 402.2 s elapsed | 195.2 sent/s | ETA 264.7 s
+2026-12-14 11:19:23,443 | encoder | INFO | Progress 79000/130162 (60.7%) | 404.6 s elapsed | 195.3 sent/s | ETA 262.0 s
+2026-12-14 11:19:25,972 | encoder | INFO | Progress 79500/130162 (61.1%) | 407.1 s elapsed | 195.3 sent/s | ETA 259.4 s
+2026-12-14 11:19:27,155 | lstm | INFO | LSTM processed 1250000 words so far
+2026-12-14 11:19:28,406 | encoder | INFO | Progress 80000/130162 (61.5%) | 409.6 s elapsed | 195.3 sent/s | ETA 256.8 s
+2026-12-14 11:19:30,983 | encoder | INFO | Progress 80500/130162 (61.8%) | 412.1 s elapsed | 195.3 sent/s | ETA 254.3 s
+2026-12-14 11:19:33,636 | encoder | INFO | Progress 81000/130162 (62.2%) | 414.8 s elapsed | 195.3 sent/s | ETA 251.8 s
+2026-12-14 11:19:36,157 | encoder | INFO | Progress 81500/130162 (62.6%) | 417.3 s elapsed | 195.3 sent/s | ETA 249.2 s
+2026-12-14 11:19:38,810 | encoder | INFO | Progress 82000/130162 (63.0%) | 420.0 s elapsed | 195.3 sent/s | ETA 246.7 s
+2026-12-14 11:19:41,276 | encoder | INFO | Progress 82500/130162 (63.4%) | 422.4 s elapsed | 195.3 sent/s | ETA 244.1 s
+2026-12-14 11:19:43,586 | lstm | INFO | LSTM processed 1300000 words so far
+2026-12-14 11:19:43,874 | encoder | INFO | Progress 83000/130162 (63.8%) | 425.0 s elapsed | 195.3 sent/s | ETA 241.5 s
+2026-12-14 11:19:46,617 | encoder | INFO | Progress 83500/130162 (64.2%) | 427.8 s elapsed | 195.2 sent/s | ETA 239.1 s
+2026-12-14 11:19:49,281 | encoder | INFO | Progress 84000/130162 (64.5%) | 430.4 s elapsed | 195.1 sent/s | ETA 236.5 s
+2026-12-14 11:19:52,098 | encoder | INFO | Progress 84500/130162 (64.9%) | 433.3 s elapsed | 195.0 sent/s | ETA 234.1 s
+2026-12-14 11:19:54,856 | encoder | INFO | Progress 85000/130162 (65.3%) | 436.0 s elapsed | 194.9 sent/s | ETA 231.7 s
+2026-12-14 11:19:57,607 | encoder | INFO | Progress 85500/130162 (65.7%) | 438.8 s elapsed | 194.9 sent/s | ETA 229.2 s
+2026-12-14 11:20:00,073 | lstm | INFO | LSTM processed 1350000 words so far
+2026-12-14 11:20:00,364 | encoder | INFO | Progress 86000/130162 (66.1%) | 441.5 s elapsed | 194.8 sent/s | ETA 226.7 s
+2026-12-14 11:20:02,962 | encoder | INFO | Progress 86500/130162 (66.5%) | 444.1 s elapsed | 194.8 sent/s | ETA 224.2 s
+2026-12-14 11:20:05,408 | encoder | INFO | Progress 87000/130162 (66.8%) | 446.6 s elapsed | 194.8 sent/s | ETA 221.5 s
+2026-12-14 11:20:08,083 | encoder | INFO | Progress 87500/130162 (67.2%) | 449.2 s elapsed | 194.8 sent/s | ETA 219.0 s
+2026-12-14 11:20:10,713 | encoder | INFO | Progress 88000/130162 (67.6%) | 451.9 s elapsed | 194.7 sent/s | ETA 216.5 s
+2026-12-14 11:20:13,354 | encoder | INFO | Progress 88500/130162 (68.0%) | 454.5 s elapsed | 194.7 sent/s | ETA 214.0 s
+2026-12-14 11:20:16,150 | encoder | INFO | Progress 89000/130162 (68.4%) | 457.3 s elapsed | 194.6 sent/s | ETA 211.5 s
+2026-12-14 11:20:16,422 | lstm | INFO | LSTM processed 1400000 words so far
+2026-12-14 11:20:18,742 | encoder | INFO | Progress 89500/130162 (68.8%) | 459.9 s elapsed | 194.6 sent/s | ETA 208.9 s
+2026-12-14 11:20:21,422 | encoder | INFO | Progress 90000/130162 (69.1%) | 462.6 s elapsed | 194.6 sent/s | ETA 206.4 s
+2026-12-14 11:20:24,261 | encoder | INFO | Progress 90500/130162 (69.5%) | 465.4 s elapsed | 194.4 sent/s | ETA 204.0 s
+2026-12-14 11:20:26,813 | encoder | INFO | Progress 91000/130162 (69.9%) | 468.0 s elapsed | 194.5 sent/s | ETA 201.4 s
+2026-12-14 11:20:29,384 | encoder | INFO | Progress 91500/130162 (70.3%) | 470.5 s elapsed | 194.5 sent/s | ETA 198.8 s
+2026-12-14 11:20:32,069 | encoder | INFO | Progress 92000/130162 (70.7%) | 473.2 s elapsed | 194.4 sent/s | ETA 196.3 s
+2026-12-14 11:20:32,819 | lstm | INFO | LSTM processed 1450000 words so far
+2026-12-14 11:20:34,663 | encoder | INFO | Progress 92500/130162 (71.1%) | 475.8 s elapsed | 194.4 sent/s | ETA 193.7 s
+2026-12-14 11:20:37,471 | encoder | INFO | Progress 93000/130162 (71.4%) | 478.6 s elapsed | 194.3 sent/s | ETA 191.3 s
+2026-12-14 11:20:40,359 | encoder | INFO | Progress 93500/130162 (71.8%) | 481.5 s elapsed | 194.2 sent/s | ETA 188.8 s
+2026-12-14 11:20:42,953 | encoder | INFO | Progress 94000/130162 (72.2%) | 484.1 s elapsed | 194.2 sent/s | ETA 186.2 s
+2026-12-14 11:20:45,611 | encoder | INFO | Progress 94500/130162 (72.6%) | 486.8 s elapsed | 194.1 sent/s | ETA 183.7 s
+2026-12-14 11:20:48,235 | encoder | INFO | Progress 95000/130162 (73.0%) | 489.4 s elapsed | 194.1 sent/s | ETA 181.1 s
+2026-12-14 11:20:49,203 | lstm | INFO | LSTM processed 1500000 words so far
+2026-12-14 11:20:50,822 | encoder | INFO | Progress 95500/130162 (73.4%) | 492.0 s elapsed | 194.1 sent/s | ETA 178.6 s
+2026-12-14 11:20:53,518 | encoder | INFO | Progress 96000/130162 (73.8%) | 494.7 s elapsed | 194.1 sent/s | ETA 176.0 s
+2026-12-14 11:20:56,207 | encoder | INFO | Progress 96500/130162 (74.1%) | 497.4 s elapsed | 194.0 sent/s | ETA 173.5 s
+2026-12-14 11:20:58,884 | encoder | INFO | Progress 97000/130162 (74.5%) | 500.0 s elapsed | 194.0 sent/s | ETA 171.0 s
+2026-12-14 11:21:01,531 | encoder | INFO | Progress 97500/130162 (74.9%) | 502.7 s elapsed | 194.0 sent/s | ETA 168.4 s
+2026-12-14 11:21:04,076 | encoder | INFO | Progress 98000/130162 (75.3%) | 505.2 s elapsed | 194.0 sent/s | ETA 165.8 s
+2026-12-14 11:21:05,549 | lstm | INFO | LSTM processed 1550000 words so far
+2026-12-14 11:21:06,703 | encoder | INFO | Progress 98500/130162 (75.7%) | 507.9 s elapsed | 193.9 sent/s | ETA 163.2 s
+2026-12-14 11:21:09,149 | encoder | INFO | Progress 99000/130162 (76.1%) | 510.3 s elapsed | 194.0 sent/s | ETA 160.6 s
+2026-12-14 11:21:11,530 | encoder | INFO | Progress 99500/130162 (76.4%) | 512.7 s elapsed | 194.1 sent/s | ETA 158.0 s
+2026-12-14 11:21:14,398 | encoder | INFO | Progress 100000/130162 (76.8%) | 515.6 s elapsed | 194.0 sent/s | ETA 155.5 s
+2026-12-14 11:21:16,827 | encoder | INFO | Progress 100500/130162 (77.2%) | 518.0 s elapsed | 194.0 sent/s | ETA 152.9 s
+2026-12-14 11:21:19,418 | encoder | INFO | Progress 101000/130162 (77.6%) | 520.6 s elapsed | 194.0 sent/s | ETA 150.3 s
+2026-12-14 11:21:21,887 | lstm | INFO | LSTM processed 1600000 words so far
+2026-12-14 11:21:22,073 | encoder | INFO | Progress 101500/130162 (78.0%) | 523.2 s elapsed | 194.0 sent/s | ETA 147.8 s
+2026-12-14 11:21:24,737 | encoder | INFO | Progress 102000/130162 (78.4%) | 525.9 s elapsed | 194.0 sent/s | ETA 145.2 s
+2026-12-14 11:21:27,419 | encoder | INFO | Progress 102500/130162 (78.7%) | 528.6 s elapsed | 193.9 sent/s | ETA 142.6 s
+2026-12-14 11:21:30,054 | encoder | INFO | Progress 103000/130162 (79.1%) | 531.2 s elapsed | 193.9 sent/s | ETA 140.1 s
+2026-12-14 11:21:32,653 | encoder | INFO | Progress 103500/130162 (79.5%) | 533.8 s elapsed | 193.9 sent/s | ETA 137.5 s
+2026-12-14 11:21:35,374 | encoder | INFO | Progress 104000/130162 (79.9%) | 536.5 s elapsed | 193.8 sent/s | ETA 135.0 s
+2026-12-14 11:21:37,875 | encoder | INFO | Progress 104500/130162 (80.3%) | 539.0 s elapsed | 193.9 sent/s | ETA 132.4 s
+2026-12-14 11:21:38,224 | lstm | INFO | LSTM processed 1650000 words so far
+2026-12-14 11:21:40,489 | encoder | INFO | Progress 105000/130162 (80.7%) | 541.6 s elapsed | 193.9 sent/s | ETA 129.8 s
+2026-12-14 11:21:43,267 | encoder | INFO | Progress 105500/130162 (81.1%) | 544.4 s elapsed | 193.8 sent/s | ETA 127.3 s
+2026-12-14 11:21:46,026 | encoder | INFO | Progress 106000/130162 (81.4%) | 547.2 s elapsed | 193.7 sent/s | ETA 124.7 s
+2026-12-14 11:21:48,926 | encoder | INFO | Progress 106500/130162 (81.8%) | 550.1 s elapsed | 193.6 sent/s | ETA 122.2 s
+2026-12-14 11:21:51,583 | encoder | INFO | Progress 107000/130162 (82.2%) | 552.7 s elapsed | 193.6 sent/s | ETA 119.7 s
+2026-12-14 11:21:54,489 | encoder | INFO | Progress 107500/130162 (82.6%) | 555.6 s elapsed | 193.5 sent/s | ETA 117.1 s
+2026-12-14 11:21:54,560 | lstm | INFO | LSTM processed 1700000 words so far
+2026-12-14 11:21:57,049 | encoder | INFO | Progress 108000/130162 (83.0%) | 558.2 s elapsed | 193.5 sent/s | ETA 114.5 s
+2026-12-14 11:21:59,546 | encoder | INFO | Progress 108500/130162 (83.4%) | 560.7 s elapsed | 193.5 sent/s | ETA 111.9 s
+2026-12-14 11:22:02,227 | encoder | INFO | Progress 109000/130162 (83.7%) | 563.4 s elapsed | 193.5 sent/s | ETA 109.4 s
+2026-12-14 11:22:04,779 | encoder | INFO | Progress 109500/130162 (84.1%) | 565.9 s elapsed | 193.5 sent/s | ETA 106.8 s
+2026-12-14 11:22:07,200 | encoder | INFO | Progress 110000/130162 (84.5%) | 568.4 s elapsed | 193.5 sent/s | ETA 104.2 s
+2026-12-14 11:22:09,689 | encoder | INFO | Progress 110500/130162 (84.9%) | 570.8 s elapsed | 193.6 sent/s | ETA 101.6 s
+2026-12-14 11:22:10,831 | lstm | INFO | LSTM processed 1750000 words so far
+2026-12-14 11:22:12,315 | encoder | INFO | Progress 111000/130162 (85.3%) | 573.5 s elapsed | 193.6 sent/s | ETA 99.0 s
+2026-12-14 11:22:15,020 | encoder | INFO | Progress 111500/130162 (85.7%) | 576.2 s elapsed | 193.5 sent/s | ETA 96.4 s
+2026-12-14 11:22:17,563 | encoder | INFO | Progress 112000/130162 (86.0%) | 578.7 s elapsed | 193.5 sent/s | ETA 93.8 s
+2026-12-14 11:22:20,207 | encoder | INFO | Progress 112500/130162 (86.4%) | 581.4 s elapsed | 193.5 sent/s | ETA 91.3 s
+2026-12-14 11:22:22,829 | encoder | INFO | Progress 113000/130162 (86.8%) | 584.0 s elapsed | 193.5 sent/s | ETA 88.7 s
+2026-12-14 11:22:25,304 | encoder | INFO | Progress 113500/130162 (87.2%) | 586.5 s elapsed | 193.5 sent/s | ETA 86.1 s
+2026-12-14 11:22:27,111 | lstm | INFO | LSTM processed 1800000 words so far
+2026-12-14 11:22:27,975 | encoder | INFO | Progress 114000/130162 (87.6%) | 589.1 s elapsed | 193.5 sent/s | ETA 83.5 s
+2026-12-14 11:22:30,702 | encoder | INFO | Progress 114500/130162 (88.0%) | 591.9 s elapsed | 193.5 sent/s | ETA 81.0 s
+2026-12-14 11:22:33,527 | encoder | INFO | Progress 115000/130162 (88.4%) | 594.7 s elapsed | 193.4 sent/s | ETA 78.4 s
+2026-12-14 11:22:36,154 | encoder | INFO | Progress 115500/130162 (88.7%) | 597.3 s elapsed | 193.4 sent/s | ETA 75.8 s
+2026-12-14 11:22:38,660 | encoder | INFO | Progress 116000/130162 (89.1%) | 599.8 s elapsed | 193.4 sent/s | ETA 73.2 s
+2026-12-14 11:22:41,502 | encoder | INFO | Progress 116500/130162 (89.5%) | 602.7 s elapsed | 193.3 sent/s | ETA 70.7 s
+2026-12-14 11:22:43,519 | lstm | INFO | LSTM processed 1850000 words so far
+2026-12-14 11:22:44,197 | encoder | INFO | Progress 117000/130162 (89.9%) | 605.4 s elapsed | 193.3 sent/s | ETA 68.1 s
+2026-12-14 11:22:46,752 | encoder | INFO | Progress 117500/130162 (90.3%) | 607.9 s elapsed | 193.3 sent/s | ETA 65.5 s
+2026-12-14 11:22:49,334 | encoder | INFO | Progress 118000/130162 (90.7%) | 610.5 s elapsed | 193.3 sent/s | ETA 62.9 s
+2026-12-14 11:22:51,939 | encoder | INFO | Progress 118500/130162 (91.0%) | 613.1 s elapsed | 193.3 sent/s | ETA 60.3 s
+2026-12-14 11:22:54,516 | encoder | INFO | Progress 119000/130162 (91.4%) | 615.7 s elapsed | 193.3 sent/s | ETA 57.7 s
+2026-12-14 11:22:57,072 | encoder | INFO | Progress 119500/130162 (91.8%) | 618.2 s elapsed | 193.3 sent/s | ETA 55.2 s
+2026-12-14 11:22:59,581 | encoder | INFO | Progress 120000/130162 (92.2%) | 620.7 s elapsed | 193.3 sent/s | ETA 52.6 s
+2026-12-14 11:22:59,823 | lstm | INFO | LSTM processed 1900000 words so far
+2026-12-14 11:23:02,226 | encoder | INFO | Progress 120500/130162 (92.6%) | 623.4 s elapsed | 193.3 sent/s | ETA 50.0 s
+2026-12-14 11:23:04,622 | encoder | INFO | Progress 121000/130162 (93.0%) | 625.8 s elapsed | 193.4 sent/s | ETA 47.4 s
+2026-12-14 11:23:07,219 | encoder | INFO | Progress 121500/130162 (93.3%) | 628.4 s elapsed | 193.4 sent/s | ETA 44.8 s
+2026-12-14 11:23:09,834 | encoder | INFO | Progress 122000/130162 (93.7%) | 631.0 s elapsed | 193.3 sent/s | ETA 42.2 s
+2026-12-14 11:23:12,307 | encoder | INFO | Progress 122500/130162 (94.1%) | 633.5 s elapsed | 193.4 sent/s | ETA 39.6 s
+2026-12-14 11:23:14,992 | encoder | INFO | Progress 123000/130162 (94.5%) | 636.2 s elapsed | 193.3 sent/s | ETA 37.0 s
+2026-12-14 11:23:16,210 | lstm | INFO | LSTM processed 1950000 words so far
+2026-12-14 11:23:17,594 | encoder | INFO | Progress 123500/130162 (94.9%) | 638.8 s elapsed | 193.3 sent/s | ETA 34.5 s
+2026-12-14 11:23:20,096 | encoder | INFO | Progress 124000/130162 (95.3%) | 641.3 s elapsed | 193.4 sent/s | ETA 31.9 s
+2026-12-14 11:23:22,665 | encoder | INFO | Progress 124500/130162 (95.7%) | 643.8 s elapsed | 193.4 sent/s | ETA 29.3 s
+2026-12-14 11:23:25,433 | encoder | INFO | Progress 125000/130162 (96.0%) | 646.6 s elapsed | 193.3 sent/s | ETA 26.7 s
+2026-12-14 11:23:28,104 | encoder | INFO | Progress 125500/130162 (96.4%) | 649.3 s elapsed | 193.3 sent/s | ETA 24.1 s
+2026-12-14 11:23:30,706 | encoder | INFO | Progress 126000/130162 (96.8%) | 651.9 s elapsed | 193.3 sent/s | ETA 21.5 s
+2026-12-14 11:23:32,591 | lstm | INFO | LSTM processed 2000000 words so far
+2026-12-14 11:23:33,420 | encoder | INFO | Progress 126500/130162 (97.2%) | 654.6 s elapsed | 193.3 sent/s | ETA 18.9 s
+2026-12-14 11:23:36,148 | encoder | INFO | Progress 127000/130162 (97.6%) | 657.3 s elapsed | 193.2 sent/s | ETA 16.4 s
+2026-12-14 11:23:38,749 | encoder | INFO | Progress 127500/130162 (98.0%) | 659.9 s elapsed | 193.2 sent/s | ETA 13.8 s
+2026-12-14 11:23:41,603 | encoder | INFO | Progress 128000/130162 (98.3%) | 662.8 s elapsed | 193.1 sent/s | ETA 11.2 s
+2026-12-14 11:23:44,020 | encoder | INFO | Progress 128500/130162 (98.7%) | 665.2 s elapsed | 193.2 sent/s | ETA 8.6 s
+2026-12-14 11:23:46,639 | encoder | INFO | Progress 129000/130162 (99.1%) | 667.8 s elapsed | 193.2 sent/s | ETA 6.0 s
+2026-12-14 11:23:49,160 | lstm | INFO | LSTM processed 2050000 words so far
+2026-12-14 11:23:49,339 | encoder | INFO | Progress 129500/130162 (99.5%) | 670.5 s elapsed | 193.1 sent/s | ETA 3.4 s
+2026-12-14 11:23:52,007 | encoder | INFO | Progress 130000/130162 (99.9%) | 673.2 s elapsed | 193.1 sent/s | ETA 0.8 s
+2026-12-14 11:23:52,963 | encoder | INFO | Progress 130162/130162 (100.0%) | 674.1 s elapsed | 193.1 sent/s | ETA 0.0 s

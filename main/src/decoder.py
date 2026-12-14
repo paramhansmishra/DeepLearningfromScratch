@@ -1,6 +1,6 @@
 import pandas as pd
-from DeepLearningfromScratch.main.src.ohe import OneHotEncoder
-from DeepLearningfromScratch.main.src.lstm import LSTM
+from ohe import OneHotEncoder
+from lstm import LSTM
 import numpy as np
 import logging
 import time
@@ -58,7 +58,7 @@ for i in range(len(HINDI)):
 
     words = []
     x = eng_ohe.oneHotEncode(["<start>"])[0]     # seed with <start>
-    for _ in range(30):                          # safety cap
+    for _ in range(30):                          # safety cap -> prevent infinite loop
         lstm_cell.forward(x)
         idx = softmax(lstm_cell.ht @ W_out)
         w   = eng_ohe.id2word[idx]

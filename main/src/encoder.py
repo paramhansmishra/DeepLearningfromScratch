@@ -1,7 +1,7 @@
-from DeepLearningfromScratch.main.src.lstm import LSTM
+from lstm import LSTM
 import numpy as np
 import pandas as pd
-from DeepLearningfromScratch.ohe import OneHotEncoder
+from ohe import (OneHotEncoder)
 import logging
 import time
 
@@ -33,7 +33,7 @@ lstm_cell = LSTM(ohe.length(), 64)
 log.info("LSTM created. iSize=%d hSize=64", ohe.length())
 
 # Store per-sentence state vectors in a memory-mapped file (not Python RAM).
-# Flat (128,) per row. Memory stays constant; reads back as a plain numpy array.
+# Flat (64,) per row. Memory stays constant; reads back as a plain numpy array.
 state_path_ct = "state_vectors_ct.npy"
 state_path_ht = "state_vectors_ht.npy"
 total = len(english)
@@ -76,5 +76,5 @@ ht_states.flush()
 #     states.shape, states.dtype, float(states.min()), float(states.max()),
 #     np.round(row0[:5], 4), np.round(rowN[:5], 4),
 # )
-log.info("Encoder loop done. %d state vectors written to %s. total time %.1f s",
+log.info("Encoder loop done. %d state vectors written to %s and %s. total time %.1f s",
          total, state_path_ct, state_path_ht, elapsed)

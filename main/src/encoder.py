@@ -1,7 +1,7 @@
-from DeepLearningfromScratch.main.src.lstm import LSTM
+from lstm import LSTM
 import numpy as np
 import pandas as pd
-from DeepLearningfromScratch.ohe import OneHotEncoder
+from ohe import OneHotEncoder
 import logging
 import time
 
@@ -76,5 +76,5 @@ ht_states.flush()
 #     states.shape, states.dtype, float(states.min()), float(states.max()),
 #     np.round(row0[:5], 4), np.round(rowN[:5], 4),
 # )
-log.info("Encoder loop done. %d state vectors written to %s. total time %.1f s",
+log.info("Encoder loop done. %d state vectors written to %s & %s. total time %.1f s",
          total, state_path_ct, state_path_ht, elapsed)

@@ -60,7 +60,7 @@ for i in range(len(HINDI)):
     x = eng_ohe.oneHotEncode(["<start>"])[0]     # seed with <start>
     for _ in range(30):                          # safety cap
         lstm_cell.forward(x)
-        idx = softmax(lstm_cell.ht @ W_out)
+        idx = softmax(lstm_cell.ht)
         w   = eng_ohe.id2word[idx]
         if w == "<end>":
             break

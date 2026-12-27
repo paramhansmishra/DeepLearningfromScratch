@@ -1,6 +1,6 @@
 import pandas as pd
-from DeepLearningfromScratch.main.src.ohe import OneHotEncoder
-from DeepLearningfromScratch.main.src.lstm import LSTM
+from ohe import OneHotEncoder
+from lstm import LSTM
 import numpy as np
 import logging
 import time
@@ -38,9 +38,12 @@ eng_ohe = OneHotEncoder()
 eng_ohe.addKey("<start>")
 eng_ohe.build(df.iloc[:,0])
 eng_ohe.addKey("<end>")
+log.info("OHE built. vocab (wordlist length) = %d", eng_ohe.length())
 
-lstm_cell = LSTM(ohe.length())
-log.info("LSTM created. iSize=%d hSize=%d", ohe.length(), lstm_cell.hSize)
+lstm_cell = LSTM(eng_ohe.length())
+log.info("LSTM created. iSize=%d hSize=%d", eng_ohe.length(), lstm_cell.hSize)
+
+W_out = np.random.uniform(-0.1, 0.1, (lstm_cell.hSize, eng_ohe.length()))
 
 ct_states = np.memmap("state_vectors_ct.npy", shape=(len(HINDI), 64), dtype="float64", mode="r")
 ht_states = np.memmap("state_vectors_ht.npy", shape=(len(HINDI), 64), dtype="float64", mode="r")
@@ -60,7 +63,7 @@ for i in range(len(HINDI)):
     x = eng_ohe.oneHotEncode(["<start>"])[0]     # seed with <start>
     for _ in range(30):                          # safety cap
         lstm_cell.forward(x)
-        idx = softmax(lstm_cell.ht)
+        idx = softmax(lstm_cell.ht @ W_out)
         w   = eng_ohe.id2word[idx]
         if w == "<end>":
             break

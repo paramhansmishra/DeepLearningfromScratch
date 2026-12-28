@@ -67,3 +67,36 @@ def forgetGate(self, ht, x):
     ft = self.sigmoid((self.Wf_h @ ht + self.Wf_i[:, idx]) + self.bf)
     self.ct *= ft                                     # Wf_h @ ht = (128,128) x (128,)
 ```
+
+## 2. Decoder 10x slower after output projection
+
+**What happened:** decoder dropped from ~222 sent/s to ~20-22 sent/s after adding `W_out`.
+
+**Proof:**
+```
+Progress 500/130162 (0.4%) | 22.9 s elapsed | 21.9 sent/s | ETA 5933.9 s
+```
+
+**Root cause:** the encoder never had this cost (the one-hot column trick, see Challenge 1,
+removed the big multiply there). But the decoder output projection cannot use the same trick:
+it needs a score for EVERY word, so `ht @ W_out` is a full 64 x 116150 matmul per step,
+30 steps per sentence.
+
+**Idea tested: top-k of probabilities (keep top 2-3, skip the rest).**
+Does not work. Finding the top-k of 116k scores requires computing all 116k scores first.
+Top-k only saves the softmax (the cheap part), not the matmul (the expensive part).
+Top-k is a sampling/quality trick, not a speed trick.
+
+**Possible solutions:**
+
+| # | Solution | Speedup | Effort | Notes |
+|---|----------|---------|--------|-------|
+| 1 | Cap English vocab to top-N (e.g. 20000) in `ohe.py` | ~6x | small | 20k words cover nearly all sentences |
+| 2 | Reduce 30-word safety cap to 15 | ~2x | 1 line | no quality benefit |
+| 3 | float32 `W_out` | ~1.5x | tiny | minor |
+
+**Planned solution:** option 1. Add `maxWords` param to `OneHotEncoder.build()`, keep
+top-N by word frequency. Re-run encoder (Hindi top-N) and decoder (English top-N).
+Also keeps future training ~6x lighter.
+
+**Status:** open, not applied yet.

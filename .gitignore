@@ -1,0 +1,9 @@
+state_vectors_ct.npy
+state_vectors_ht.npy
+.instructions.md
+*.log
+
+__pycache__/
+*.pyc
+main/src/__pycache__/
+env
